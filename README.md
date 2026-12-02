@@ -49,22 +49,16 @@ The project follows six review sessions from **November 13 to December 2, 2026**
 
 ## Roles & Responsibilities
 
-**Team Lead — Maysa Gamal Khashaba**
-
-- Coordinate team discussions and task allocation.
-- Track milestones and delivery requirements.
-- Coordinate design reviews, documentation, and final delivery.
-
-**Shared Team Responsibilities**
-
-| Area | Responsibilities |
+| Team Member | Role / Main Contributions |
 |---|---|
-| UX Research | Prepare and conduct interviews, document findings, and analyze competitors |
-| Research Synthesis | Develop insights, problem statements, personas, and user journeys |
-| Ideation & Structure | Prioritize features and create information architecture and user flows |
-| UI Design | Create wireframes, the design system, and high-fidelity screens |
-| Prototyping & Testing | Connect journeys, conduct usability tests, and refine the design |
-| Documentation | Prepare the case study, project files, handoff materials, and presentation |
+| Maysa Gamal Khashaba | Team Lead — Team Coordination, User Interviews, Stakeholder Interview, Ideation, Design System, Low-Fidelity Wireframes, and High-Fidelity UI Design |
+| Wafaa Talaat Zedan | User Interviews, Competitor Analysis, Ideation, User Flows, Design System, and Presentation |
+| Mariam Shrief Thabet | Stakeholder Interview, Affinity Mapping, Ideation, Design System, Mid-Fidelity Wireframes, and High-Fidelity UI Design |
+| Elizabith Tawadiros Abd El Malek | User Interviews, Ideation, Design System, High-Fidelity UI Design, and Presentation |
+| Basant Salah AbdelAal | User Interviews, Problem Statement, User Persona, Ideation, Information Architecture, Design System, and High-Fidelity UI Design |
+| Rawan AbdElAal Ramadan | User Interviews, Empathy Mapping, Ideation, Low-Fidelity Wireframes, and High-Fidelity UI Design |
+
+Team members also collaborated on design reviews and project discussions.
 
 ---
 
